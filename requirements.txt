@@ -1,4 +1,4 @@
-ctransformers==0.2.5
+ctransformers==0.2.27 --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org
 sentence-transformers==2.2.2
 pinecone-client==2.2.4
 langchain==0.0.225
